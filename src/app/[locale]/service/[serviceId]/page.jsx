@@ -2,7 +2,7 @@ import '@fontsource/inter/400.css';
 import '@fontsource/inter/600.css';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { getServices } from '@/app/utils/api';
+import { getServices } from '@/app/[locale]/utils/api';
 import { ArrowBigRight } from 'lucide-react';
 import ServiceImages from '@/components/ServiceImages';
 

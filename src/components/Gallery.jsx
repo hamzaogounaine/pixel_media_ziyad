@@ -1,4 +1,4 @@
-import { getGallery } from '@/app/utils/api';
+import { getGallery } from '@/app/[locale]/utils/api';
 import React from 'react';
 import '@fontsource/inter/400.css'; // Regular
 import '@fontsource/inter/600.css'; // Semi-bold
